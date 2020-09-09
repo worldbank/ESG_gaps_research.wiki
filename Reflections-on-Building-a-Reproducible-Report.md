@@ -13,6 +13,8 @@ Areas of focus include:
 
 * A special set of issues arose because two authors were primarily fluent in R while a third was fluent in Python
 * Raw data was loaded and cleaned in python, which returned an R data frame to the the calling function in R
+* Some background analysis and prototyping was done in jupyter notebooks, then had to be recreated in R. In some cases,
+  results were different and had to be resolved
 * Subtle but important differences between python and R can have difficult to detect impacts. For example, the `sd()` function in R computes
   the sample standard deviation (df = n-1) whereas `np.std()` in python returns the population standard deviation (df = n). Once this was
   discovered we standardized on the sample standard deviation even though the population standard deviation is probably more appropriate,
